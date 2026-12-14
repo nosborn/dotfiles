@@ -1,6 +1,8 @@
 {{- $git := index . "git" | default dict -}}
 {{- $github := index . "github" | default dict -}}
 
+progress = false
+
 [data]
 name = "Nick Osborn"
 where = "{{ promptStringOnce . "where" "where" }}"
